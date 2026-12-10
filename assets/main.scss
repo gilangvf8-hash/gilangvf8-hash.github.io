@@ -1,214 +1,87 @@
+
 ---
 ---
 
 @import "minima";
 
-/* ===== Elegant Minima Theme ===== */
+/* Minima Post Content */
 
-$brand-color: #1e3a5f;
-$accent-color: #c9a227;
-$text-color: #2f3640;
-$background-color: #f8fafc;
-$card-color: #ffffff;
-$border-color: #dde3ea;
-
-/* Background */
-body{
-  background: linear-gradient(180deg,#f8fafc,#eef2f7);
-  color:$text-color;
+.post-content {
+  margin-top: 20px;
+  margin-bottom: 30px;
+  line-height: 1.75;
+  color: #424242;
+  font-size: 16px;
+  overflow-wrap: break-word;
 }
 
-/* Layout */
-.container{
-  max-width:920px;
-  margin:2rem auto;
-  padding:0 1rem;
+.post-content h2 {
+  font-size: 24px;
+  font-weight: 400;
+  margin-top: 35px;
+  margin-bottom: 15px;
 }
 
-/* Card */
-.card{
-  background:$card-color;
-  border:1px solid $border-color;
-  border-radius:14px;
-  padding:1.6rem;
-  margin-bottom:1.6rem;
-  box-shadow:0 8px 24px rgba(30,58,95,.08);
-  transition:.3s;
+.post-content h3 {
+  font-size: 20px;
+  font-weight: 400;
+  margin-top: 28px;
 }
 
-.card:hover{
-  transform:translateY(-4px);
-  box-shadow:0 14px 36px rgba(30,58,95,.14);
+.post-content p {
+  margin-bottom: 18px;
 }
 
-/* Header */
-.repo-info{
-  display:flex;
-  justify-content:space-between;
-  align-items:flex-start;
-  gap:1rem;
-  margin-bottom:1.5rem;
+.post-content a {
+  color: #2a7ae2;
+  text-decoration: none;
 }
 
-.repo-info h1{
-  margin:0;
-  color:$brand-color;
-  font-weight:700;
+.post-content a:hover {
+  text-decoration: underline;
 }
 
-.post-meta{
-  color:#6b7280;
-  font-size:.9rem;
+.post-content img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 20px auto;
 }
 
-/* File List */
-.file-list{
-  background:#fff;
-  border:1px solid $border-color;
-  border-radius:12px;
-  overflow:hidden;
+.post-content blockquote {
+  color: #828282;
+  border-left: 4px solid #e8e8e8;
+  padding-left: 15px;
+  font-style: italic;
 }
 
-.file{
-  display:grid;
-  grid-template-columns:34px 1fr auto;
-  gap:14px;
-  padding:15px;
-  color:$text-color;
-  text-decoration:none;
-  border-bottom:1px solid #edf1f5;
-  transition:.25s;
+.post-content pre {
+  padding: 12px;
+  overflow-x: auto;
+  background: #f6f8fa;
+  border: 1px solid #e8e8e8;
+  border-radius: 4px;
 }
 
-.file:last-child{
-  border-bottom:none;
+.post-content code {
+  background: #f6f8fa;
+  padding: 2px 5px;
+  border-radius: 3px;
 }
 
-.file:hover{
-  background:#f5f9ff;
+.post-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
 }
 
-.file .icon{
-  width:34px;
-  height:34px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  border-radius:8px;
-  background:linear-gradient(135deg,$brand-color,$accent-color);
-  color:white;
-  font-weight:bold;
+.post-content th,
+.post-content td {
+  border: 1px solid #e8e8e8;
+  padding: 10px;
+  text-align: left;
 }
 
-.file .name{
-  color:$brand-color;
-  font-weight:600;
-}
-
-.file .meta,
-.file .size{
-  color:#7b8794;
-  font-size:.85rem;
-}
-
-/* Artikel */
-.post-content{
-  font-size:1.08rem;
-  line-height:1.8;
-}
-
-.post-content h2,
-.post-content h3{
-  color:$brand-color;
-  border-left:4px solid $accent-color;
-  padding-left:.8rem;
-  margin-top:2rem;
-}
-
-.post-content a{
-  color:$brand-color;
-}
-
-.post-content a:hover{
-  color:$accent-color;
-}
-
-/* Code */
-pre{
-  background:#0f172a;
-  color:#f8fafc;
-  border:none;
-  border-radius:12px;
-  padding:1rem;
-  overflow:auto;
-}
-
-code{
-  background:#eef3f8;
-  color:$brand-color;
-  padding:.2em .45em;
-  border-radius:5px;
-}
-
-/* Related */
-.related-list{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:1rem;
-}
-
-.related-item{
-  background:white;
-  border:1px solid $border-color;
-  border-radius:12px;
-  padding:1rem;
-  text-decoration:none;
-  color:$text-color;
-  transition:.3s;
-}
-
-.related-item:hover{
-  border-color:$accent-color;
-  transform:translateY(-4px);
-  box-shadow:0 12px 30px rgba(30,58,95,.12);
-}
-
-/* Button */
-button,
-.button{
-  background:linear-gradient(135deg,$brand-color,$accent-color);
-  color:white;
-  border:none;
-  border-radius:8px;
-  padding:.7rem 1.2rem;
-  cursor:pointer;
-  transition:.3s;
-}
-
-button:hover,
-.button:hover{
-  opacity:.92;
-}
-
-/* Image */
-img{
-  border-radius:12px;
-  box-shadow:0 6px 18px rgba(0,0,0,.08);
-}
-
-/* Responsive */
-@media (max-width:768px){
-
-  .repo-info{
-    flex-direction:column;
-  }
-
-  .file{
-    grid-template-columns:34px 1fr;
-  }
-
-  .file .size{
-    display:none;
-  }
-
+.post-content th {
+  background: #f6f8fa;
 }
