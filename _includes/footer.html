@@ -1,3 +1,16 @@
+<!-- Navigasi posting sebelumnya & selanjutnya -->
+    <div class="related-posts file-list">
+  <h2>Postingan Lainnya</h2>
+  {% for post in site.posts limit:3 %}
+    {% if post.url != page.url %}
+      <div class="file">
+       ♦  <span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></span>
+      </div>
+    {% endif %}
+  {% endfor %}
+    </div>
+
+
 <footer class="site-footer">
   <div class="wrapper">
     <p class="footer-heading">{{ site.title }}</p>
