@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Kenapa Anggota Hizbut Tahrir Bisa Merasa Tersinggung Ketika Mendengar Kata Munafik"
 description: "membuat file di github"
 keywords: "Github, blog, artikel"
